@@ -1,0 +1,13 @@
+# Exclude everything by default; the Dockerfile copies only what it needs.
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+**/node_modules
+**/.next
+**/.turbo
+**/.git
+**/.env
+**/.env.*
+**/tests
